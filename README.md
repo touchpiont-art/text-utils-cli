@@ -6,7 +6,7 @@ A tiny collection of text utility functions, usable as a library or a CLI.
 
 - `word_count(text)` — counts whitespace-separated words.
 - `reverse_words(text)` — reverses the order of words in a string.
-- `is_palindrome(text)` — checks wether a string reads the same forwards and backwards (ignoring case, spaces, and punctuation).
+- `is_palindrome(text)` — checks whether a string reads the same forwards and backwards (ignoring case, spaces, and punctuation).
 
 ## Usage
 
